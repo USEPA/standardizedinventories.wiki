@@ -7,4 +7,4 @@ Provides processed EPA emission and waste generation inventories in standard tab
  further aggregated or filtered based on given criteria, and can be combined based on common facility and flows across the
   inventories. 
 
-See the [main repository page] (https://github.com/USEPA/standardizedinventories/) for more information
+See the [main repository page](https://github.com/USEPA/standardizedinventories/) for more information
