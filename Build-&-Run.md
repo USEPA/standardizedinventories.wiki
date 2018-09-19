@@ -10,35 +10,21 @@ SCM and version control are maintained in two SCM tools for ORD. GitHub is the p
 ## Preferred Method Version Deployment
 This section describes a step-by-step installation of the latest version update from GitHub to the user's computer.
 ***
-## Current output formats
-The core `stewi` module produces the following output formats:
-[Flow-By-Facility](./format%20specs/FlowByFacility.md): Each row represents the total amount of release or waste of a single type in a given year from the given facility.
-[Facility](./format%20specs/Facility.md): Each row represents a unique facility in a given inventory and given year
-[Flow](./format%20specs/Flow.md):  Each row represents a unique flow (substance or waste) in a given inventory and given year
-The `chemicalmatcher` module produces:
-[Chemical Matches](./format%20specs/ChemicalMatches.md): Each row provides a common identifier for an inventory flow chemical
-The `facilitymatcher` module produces:
-[Facility Matches](./format%20specs/FacilityMatches.md): Each row provides a common identifier for an inventory facility
-The `stewicombo` module produces:
-[Flow-By-Facility Combined](./format%20specs/FlowByFacilityCombined.md): Analagous to the flowbyfacility, with chemical and facilitymatches added.
-
-## Use of the repository output
-The standard format files without any filtering are available in the module output directories in csv format (can be opened in Excel).
- These can be downloaded and used without knowledge of Python. Within github, to get all files, select 'Clone or download', and you can download all files in the repository as a .zip.
-To download an individual file, browse and click on the .csv file of interest, then click download. 
-If the file is displayed in your browser you can use your browser's > File > Save as 
-commands to save it, but make sure you use a .csv extension with no other extension added.
+## Prerequisites
+1. **Python 3.6.5 or greater** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+a. When installing, make sure that pip gets chosen as an additional feature.
+2. The latest version of **Pip**. Included with Python installation.
 
 ## Installation of python module
-Use of Python permits further customization the output.
-This repository contains four libraries: `stewi`,`chemicalmatcher`,`facilitymatcher` and `stewicombo`. If you have Python 3.x installed, 
-pip can be called to install the downloaded package. 
+While some of the StEWI outputs can be found as .csv file in the output folder of the respective modules,
+use of Python permits further customization the output and the integration of the output into other Python programs.
 
-If you've downloaded and unzipped the file, open the command line and type
->pip install -e `directory_of_unzipped_folder`
+To download, you can select the release of interest and click the Source Code in your preferred format. Unzip/decompress
+ this file to a local folder. You can then install it by opening up a command line, navigating to that local folder
+If you're using the 0.9beta version, if you have navigated  to the unzipped folder, this will look like
+>pip install -e standardizedinventories-0-9
 
-where `directory_of_unzipped_folder` is a directory like `C:/Users/username/standardizedinventories`
-This will install the three python libraries.
+This will install the four python libraries that are part of this package and their dependencies.
 
 You can test the installation by opening up a Python console and entering
 >> import stewi
@@ -49,4 +35,9 @@ You can test the installation by opening up a Python console and entering
 
 >> import stewicombo
 
-If no error code is returned, the libraries are installed.
+If no error code is returned, the libraries are installed. See the example.py file for an example of the use of the module.
+The current version is designed to be run via an IDE (integrated development environment). Python for Windows comes with
+ IDLE and can be used, or another IDE supporting Python can be used.
+ 
+
+
