@@ -1,10 +1,15 @@
 ***
 ![StEWI](https://www.epa.gov/sites/production/files/2013-06/epa_seal_verysmall_trim.gif)
 ***
-## Welcome to the Standardized Emission and Waste Inventories (StEWI) wiki!
-## Standardized Emission and Waste Inventories (StEWI)
-Provides processed EPA emission and waste generation inventories in standard tabular formats. The standard outputs may be
- further aggregated or filtered based on given criteria, and can be combined based on common facility and flows across the
-  inventories. 
+## Standardized Emission and Waste Inventories (StEWI) Wiki
 
-See the [main repository page](https://github.com/USEPA/standardizedinventories/) for more information
+To install StEWI for general use, see [Install](Install.md), [Using StEWI](Using-StEWI.md).
+
+If you would like to contribute to StEWi, see [Contributing](Contributing.md)
+ and [Local Installation for Programmers](Local-Installation-for-Programmers.md)
+ 
+ For a list of significant contributors and contacts, see [People](People.md)
+
+
+
+
