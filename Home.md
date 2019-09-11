@@ -3,12 +3,14 @@
 ***
 ## Standardized Emission and Waste Inventories (StEWI) Wiki
 
-To install StEWI for general use, see [Install](Install.md), [Using StEWI](Using-StEWI.md).
+To install StEWI for general use, see [Install](Install) and [Using StEWI](Using-StEWI).
 
-If you would like to contribute to StEWi, see [Contributing](Contributing.md)
- and [Local Installation for Programmers](Local-Installation-for-Programmers.md)
+If you would like to contribute to StEWi, see [Contributing](Contributing)
+ and [Local Installation for Programmers](Local-Installation-for-Programmers).
  
- For a list of significant contributors and contacts, see [People](People.md)
+ For information on quality assurance and testing, see [Testing](Testing).
+ 
+ For a list of significant contributors and contacts, see [People](People).
 
 
 

@@ -1,3 +1,6 @@
+StEWI has been developed as part of the EPA Office of Research and Development's
+[Chemical Safety and Sustainability](Chemical Safety for Sustainability) program.
+
 ## Contributors
 
 [Wesley Ingwersen](https://github.com/WesIngwersen), EPA/ORD
