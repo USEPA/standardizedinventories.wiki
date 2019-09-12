@@ -11,7 +11,7 @@ We recommend installing a 'release' rather than the latest code in the master br
 Install a release directly from github using pip.
  From a command line interface, run:
  
-`pip install git+https://github.com/USEPA/standardizedinventories@v0,9#egg=standardizedinventories`
+`pip install git+https://github.com/USEPA/standardizedinventories@v0.9.1#egg=standardizedinventories`
 
 where you can replace 'v0,9' with the tag of the version you wish to use under [Releases](https://github.com/USEPA/standardizedinventories/releases). We generally recommend the latest release.
 
