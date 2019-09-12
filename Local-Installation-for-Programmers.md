@@ -15,6 +15,14 @@ a. Plus any Git clients you wish to use.
 
 4. **JetBrains PyCharm Community Edition** - [https://www.jetbrains.com/pycharm/download/](https://www.jetbrains.com/pycharm/download/)
 
+5. Python packages **pandas**, **requests**, and **numpy**. The [requirements.txt](https://github.com/USEPA/standardizedinventories/blob/master/requirements.txt)
+file lists the minimum version that can be used. The latest version of these packages 
+can be installed with pip from the command line: 
+```buildoutcfg
+>pip install pandas #note this also installs numpy because it is a dependency
+>pip install requests
+```
+
 ## Steps
 
 1. Unless you are part of the project team, [fork](https://guides.github.com/activities/forking/)
