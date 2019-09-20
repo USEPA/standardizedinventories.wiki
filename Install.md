@@ -13,7 +13,7 @@ Install a release directly from github using pip.
  
 `pip install git+https://github.com/USEPA/standardizedinventories@v0.9.1#egg=standardizedinventories`
 
-where you can replace 'v0,9' with the tag of the version you wish to use under [Releases](https://github.com/USEPA/standardizedinventories/releases). We generally recommend the latest release.
+where you can replace 'v0.9.1' with the tag of the version you wish to use under [Releases](https://github.com/USEPA/standardizedinventories/releases). We generally recommend the latest release.
 
 This will install the four python modules that are part of this package and their dependencies.
 
