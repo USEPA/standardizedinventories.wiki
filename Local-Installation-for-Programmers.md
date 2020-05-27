@@ -1,3 +1,5 @@
+# Local Installation
+
 ***
 
 ***
@@ -6,6 +8,7 @@ StEWI was developed on Windows 10 using the PyCharm Python IDE, Community Editio
 ## Working from the latest code in master branch using PyCharm in Windows
 
 ## Prerequisites
+
 1. **Windows** development machine preferred
 
 2. **Git** - [https://git-scm.com/downloads](https://git-scm.com/downloads)
@@ -16,8 +19,9 @@ a. Plus any Git clients you wish to use.
 4. **JetBrains PyCharm Community Edition** - [https://www.jetbrains.com/pycharm/download/](https://www.jetbrains.com/pycharm/download/)
 
 5. Python packages **pandas**, **requests**, and **numpy**. The [requirements.txt](https://github.com/USEPA/standardizedinventories/blob/master/requirements.txt)
-file lists the minimum version that can be used. The latest version of these packages 
-can be installed with pip from the command line: 
+file lists the minimum version that can be used. The latest version of these packages
+can be installed with pip from the command line:
+
 ```buildoutcfg
 >pip install pandas #note this also installs numpy because it is a dependency
 >pip install requests
@@ -46,4 +50,3 @@ Once done, each directory should turn blue
 6. Once back in, you should be able to open any .py
  file and run code line by line with  
 `Shift+Ctrl+E`
- 

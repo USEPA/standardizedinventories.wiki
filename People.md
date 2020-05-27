@@ -1,3 +1,5 @@
+# Contacts
+
 StEWI has been developed as part of the EPA Office of Research and Development's
 [Chemical Safety and Sustainability](Chemical Safety for Sustainability) program.
 
@@ -22,5 +24,3 @@ Sarah Cashman, ERG
 ## Contact
 
 [Wesley Ingwersen](https://github.com/WesIngwersen), EPA/ORD
-
-

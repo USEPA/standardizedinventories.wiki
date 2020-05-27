@@ -1,10 +1,12 @@
+# Docstrings
+
 Documentation of the primary functions from the four modules
-# stewi                           
- 
+
+## stewi
+
 Functions to return inventory data for a single inventory in standard formats
 
- **Functions**
- 
+## **Functions**
 
 **getInventory**(inventory\_acronym, year, stewiformat=\'flowbyfacility\', filter\_for\_LCI=False, US\_States\_Only=False)
 :   `Returns an inventory in a standard output format :param inventory_acronym: like 'TRI' :param year: year as number like 2010 :param stewiformat: standard output format for returning..'flowbyfacility' is only current :param filter_for_LCI: whether or not to filter inventory for life cycle inventory creation :param US_States_Only: includes only US states :return: dataframe with standard fields depending on output format`
@@ -23,12 +25,11 @@ Functions to return inventory data for a single inventory in standard formats
 
 **seeAvailableInventoriesandYears**(stewiformat=\'flowbyfacility\')
 
-
-# chemicalmatcher                 
+## chemicalmatcher
 
 Functions to allow retrieval of chemical and substance matches from precompiled chemical match lists or the EPA SRS web service
 
-**Functions**
+## **Functions**
 
 **get\_matches\_for\_StEWI**()
 :   `Retrieves all precompiled chemical matches :return: dataframe in ChemicalMatches standard output format`
@@ -38,11 +39,11 @@ Functions to allow retrieval of chemical and substance matches from pr
 **get\_program\_synomyms\_for\_CAS\_list**(cas\_list, inventories\_of\_interest)
 :   `Gets program synonym names for chemicals by CAS using SRS web service :param cas_list: a list of CAS numbers as strings, e.g. ['124-38-9', '74-82-8'] :param inventories_of_interest: inventory acronym, e.g. ['TRI']. Valid for 'TRI','NEI', or 'DMR' :return: dataframe with columns 'CAS' and inventory acronym with program names`
 
-# facilitymatcher                 
+# facilitymatcher
 
 Functions to match facilities across inventories
 
-**Functions**
+## **Functions**
 
 **get\_FRS\_NAICSInfo\_for\_facility\_list**(frs\_id\_list, inventories\_of\_interest\_list=None)
 :   `Returns the FRS NAICS codes for the facilities of interest. Optionally it will also filter that FRS info by inventories of interest :param frs_id_list: list of FRS IDs  e.g. ['110000491735', '110000491744'] :param inventories_of_interest_list: list of inventories to filter NAICS info by,  using StEWI inventory names e.g. ['NEI'] :return: dataframe with columns 'FRS_ID', 'Source', 'NAICS', 'PRIMARY_INDICATOR'`
@@ -57,11 +58,11 @@ Functions to match facilities across inventories
 **get\_matches\_for\_inventories**(inventory\_list=\[\'NEI\', \'TRI\', \'eGRID\', \'RCRAInfo\'\])
 :   `Returns all facility matches for given inventories   :param inventory_list: list of inventories for desired matches using StEWI inventory names  e.g. ['NEI','TRI'] :return: dataframe in FacilityMatches standard output format`
 
-# stewicombo                      
+## stewicombo
 
 Functions to combine inventory data
 
-**Functions**
+## **Functions**
 
 **combineFullInventories**(inventory\_dict, filter\_for\_LCI=True, remove\_overlap=True)
 :   `Combines full stewi inventories   :param inventory_dict: dictionary of inventories and years,  e.g. {"TRI":"2014","NEI":"2014","RCRAInfo":"2015"} :param filter_for_LCI: boolean. Passes through to stewi to filter_for_LCI. See stewi. :param remove_overlap: boolean. Removes overlap across inventories based on preferences  defined in globals :return: Flow-By-Facility Combined Format`
