@@ -3,6 +3,7 @@
 1. **Python 3.6.5 or greater** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. **pip**. Included with Python installation.
 3. **setuptools version >= 39**. Install via the command line
+4. **git**. [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
 `>pip install setuptools`
 
