@@ -7,9 +7,13 @@ StEWI has been developed as part of the EPA Office of Research and Development's
 
 [Wesley Ingwersen](https://github.com/WesIngwersen), EPA/ORD
 
+[Ben Young](https://github.com/bl-young), ERG
+
 [Matthew Bergmann](https://github.com/bergmamp), GDIT
 
 [Mo Li](https://github.com/MoLi7), GDIT
+
+Eric Bell, ERG
 
 [TJ Ghosh](https://github.com/TJTapajyoti), ERG
 
