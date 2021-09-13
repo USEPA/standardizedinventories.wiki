@@ -2,7 +2,7 @@
 
 [Install](Install) \
 [Install for Developers](Install-for-Developers) \
-[Using StEWI](Using-StEWI)
+[Using StEWI](Using-StEWI) \
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
 [LCA Tool Ecosystem](https://github.com/USEPA/flowsa/wiki/LCA-Tool-Ecosystem) \
 [Testing](Testing) \
