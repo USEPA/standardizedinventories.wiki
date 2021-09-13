@@ -7,7 +7,7 @@
 To install StEWI for general use, see [Install](Install) and [Using StEWI](Using-StEWI).
 
 If you would like to contribute to StEWI, see [Contributing](Contributing)
- and [Local Installation for Programmers](Local-Installation-for-Programmers).
+ and Local [Installation for Developers](Installation-for-Developers).
 
  For information on quality assurance and testing, see [Testing](Testing).
 
