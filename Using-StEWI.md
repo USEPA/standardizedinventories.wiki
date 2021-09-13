@@ -13,6 +13,6 @@ tri = stewi.getInventory('TRI', 2017)
 ```
 
 See the [examples](https://github.com/USEPA/standardizedinventories/tree/master/examples)
- directory for .py files examples that can be run in an IDE after StEWI is [installed](Install).
+ directory for .py files examples that can be run in an IDE after StEWI is [installed](../Install).
 
-See the [Docstrings](Docstrings) for the reference documentation for the primary functions.
+See the [Docstrings](../Docstrings) for the reference documentation for the primary functions.
