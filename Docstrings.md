@@ -1,5 +1,3 @@
-# Docstrings
-
 Documentation of the primary functions from the four modules
 
 ## stewi
