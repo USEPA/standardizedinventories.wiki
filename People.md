@@ -1,7 +1,7 @@
 # Contacts
 
 StEWI has been developed as part of the EPA Office of Research and Development's
-[Chemical Safety and Sustainability](Chemical Safety for Sustainability) program.
+[Chemical Safety and Sustainability](https://www.epa.gov/aboutepa/about-chemical-safety-sustainability-research-program) research program.
 
 ## Contributors
 
