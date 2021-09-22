@@ -4,7 +4,7 @@ Documentation of the primary functions from the four modules
 
 Functions to return inventory data for a single inventory in standard formats
 
-## **Functions**
+## **Functions**
 
 **getInventory**(inventory\_acronym, year, stewiformat=\'flowbyfacility\', filter\_for\_LCI=False, US\_States\_Only=False)
 :   `Returns an inventory in a standard output format :param inventory_acronym: like 'TRI' :param year: year as number like 2010 :param stewiformat: standard output format for returning..'flowbyfacility' is only current :param filter_for_LCI: whether or not to filter inventory for life cycle inventory creation :param US_States_Only: includes only US states :return: dataframe with standard fields depending on output format`
