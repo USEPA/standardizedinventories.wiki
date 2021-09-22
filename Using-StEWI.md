@@ -1,5 +1,3 @@
-# Using StEWI
-
 The current version is designed to be run via an IDE (integrated development environment) or accessed from the command line. Python for Windows comes with
  IDLE and can be used, or another IDE supporting Python can be used.
 
