@@ -1,5 +1,3 @@
-# Contributors
-
 Contributions to this project are managed through a standard github process for external contributions,
 by forking this repository, making changes in your fork, and then creating a pull request in the main repository to
 request that an administrator review and accept this changes into the repository. You must have a github account to do this.
