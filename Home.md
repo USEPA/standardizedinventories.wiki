@@ -1,5 +1,3 @@
-# Home Page
-
 ![StEWI](https://www.epa.gov/sites/production/files/2013-06/epa_seal_verysmall_trim.gif)
 
 ## Standardized Emission and Waste Inventories (StEWI) Wiki
