@@ -7,5 +7,5 @@
 [Contributing](Contributing) \
 [LCA Tool Ecosystem](LCA-Tool-Ecosystem) \
 [Testing](Testing) \
-[People](People) \
+[Acknowledgements](Acknowledgements) \
 [Suggested Citations](Suggested-Citations)
