@@ -4,9 +4,8 @@
 
 To install StEWI for general use, see [Install](Install) and [Using StEWI](Using-StEWI).
 
-If you would like to contribute to StEWI, see [Contributing](Contributing)
- and Local [Installation for Developers](Installation-for-Developers).
+If you would like to contribute to StEWI, see [Contributing](Contributing).
 
- For information on quality assurance and testing, see [Testing](Testing).
+For information on quality assurance and testing, see [Testing](Testing).
 
- For a list of significant contributors and contacts, see [People](People).
+For a list of significant contributors and contacts, see [People](People).
