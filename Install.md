@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. **Python 3.6.5 or greater** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+1. **Python 3.7 or greater** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. **pip**. Included with Python installation.
 3. **setuptools version >= 39**. Install via the command line
 4. **git**. [https://git-scm.com/downloads](https://git-scm.com/downloads)
@@ -13,9 +13,9 @@ We recommend installing a 'release' rather than the latest code in the master br
 Install a release directly from github using pip.
  From a command line interface, run:
 
-`pip install git+https://github.com/USEPA/standardizedinventories@v0.10.0#egg=StEWI`
+`pip install git+https://github.com/USEPA/standardizedinventories@v1.0.0#egg=StEWI`
 
-where you can replace 'v0.10.0' with the tag of the version you wish to use under [Releases](https://github.com/USEPA/standardizedinventories/releases). We generally recommend the latest release.
+where you can replace 'v1.0.0' with the tag of the version you wish to use under [Releases](https://github.com/USEPA/standardizedinventories/releases). We generally recommend the latest release.
 
 This will install the four python modules that are part of this package and their dependencies.
 
