@@ -6,5 +6,6 @@
 [Contributing](Contributing) \
 [LCA Tool Ecosystem](LCA-Tool-Ecosystem) \
 [Testing](Testing) \
+[Data Product Links](DataProductLinks) \
 [Acknowledgements](Acknowledgements) \
 [Suggested Citations](Suggested-Citations)
