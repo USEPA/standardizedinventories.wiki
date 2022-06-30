@@ -1,7 +1,7 @@
-# v1.0.5
-<!-- Do not change the name of this page from `DataProductLinks` or the link from the Data Catalog will break. -->
+# [v1.0.5](https://doi.org/10.23719/1526441)
+<!-- Do not change the name of this page from `DataProductLinks` or the subheader as the link from the Data Catalog will break. -->
 
-[Data Catalog](https://catalog.data.gov/dataset/stewi-v1-0-5-data-products)
+[Data Catalog](https://catalog.data.gov/dataset/stewi-v1-0-5-data-products) 
 
 Source | Year | Flow-By-Facility | Flow-By-Process | Facility | Flow
 -- | -- | -- | -- | -- | --
