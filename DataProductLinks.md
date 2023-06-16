@@ -1,3 +1,5 @@
+The most up-to-date data products can be found [here](https://github.com/USEPA/standardizedinventories/wiki/Data-Storage#remote-storage)
+
 # v1.0.5
 <!-- Do not change the name of this page from `DataProductLinks` or the subheader as the link from the Data Catalog will break. -->
 
