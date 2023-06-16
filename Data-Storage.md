@@ -18,6 +18,6 @@ while processed inventories are stored in one of the following folders:
 - ../Local/stewi/flowbyprocess
 
 # Remote Storage
-Processed inventory files associated with the latest major release are stored are stored on [Data Commons](https://edap-ord-data-commons.s3.amazonaws.com/index.html?prefix=stewi/), an Amazon AWS s3 server. Data files are stored in parquet format, as this file type is smaller and faster to read than traditional file types, such as a csv.
+Processed inventory files associated with the latest major release are stored are stored on [Data Commons](https://dmap-data-commons-ord.s3.amazonaws.com/index.html?prefix=stewi/), an Amazon AWS s3 server. Data files are stored in parquet format, as this file type is smaller and faster to read than traditional file types, such as a csv.
 
 Storing files on a remote server enables use of these files by other tools, such as [flowsa](https://github.com/USEPA/flowsa), without requiring a user to generate them locally.
